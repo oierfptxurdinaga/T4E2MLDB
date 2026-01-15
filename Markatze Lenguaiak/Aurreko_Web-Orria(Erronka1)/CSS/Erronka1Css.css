@@ -1,0 +1,356 @@
+h1 {
+    text-align: center;
+    color: white;
+}
+
+.Goiko-partea {
+    /*Header eta nav backgraoun color eta bordeak*/
+    background-color: #101523;
+    border: 2px solid white;
+    border-radius: 15px;
+
+
+}
+
+.headerimg {
+    /*hederrean dagoen logoa aditzeko*/
+    width: 300px;
+
+}
+
+nav {
+    /*navigasio menurako estiloa*/
+    text-align: center;
+    color: white;
+}
+
+/*nabigasio menuan dagoen bakoitzarentzat estiloa*/
+.nav {
+    text-decoration: none;
+    color: white;
+    margin: 15px;
+    border: 2px solid #101523;
+}
+
+.nav:hover {
+    /*Kolorez aldatzeko gainean ipintzen sarenean*/
+    background-color: white;
+    color: #006680;
+
+}
+
+footer {
+    /*footerraren estiloa*/
+    background-color: #101523;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border: 2px solid white;
+    border-radius: 15px;
+
+
+}
+
+.footer-social {
+    /*footerran objektuak antolatuta egoteko*/
+    display: flex;
+    gap: 15px;
+}
+
+.imgfooter {
+    /*footerran dauden argazkiak edukitzeko*/
+    width: 50px;
+}
+
+section {
+    display: flex;
+    gap: 10px;
+    align-items: stretch;
+}
+
+.Nor-Gara {
+    /*Nor Gara taula estiloa emateko*/
+    color: white;
+    max-width: 700px;
+    margin: auto;
+    border: 2px solid white;
+    border-radius: 15px;
+    padding: 20px;
+    gap: 20px;
+    align-items: center;
+    background-image: linear-gradient(135deg, #b0b0b0, #7d7d7d);
+    flex-direction: row-reverse;
+    box-shadow: 10px 10px 20px black;
+    flex: 1;
+    overflow: hidden;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+.imgnorgara {
+    /*Nor Gara taulan dagoen ergazkiari estiloa emateko*/
+    width: 250px;
+    border: 2px solid white;
+    border-radius: 15px;
+    box-shadow: 10px 10px 20px black;
+}
+
+.taldeak {
+    /*Taldeak taulan dagoen ergazkiari estiloa emateko*/
+    color: white;
+    max-width: 700px;
+    margin: auto;
+    border: 2px solid white;
+    border-radius: 15px;
+    padding: 20px;
+    gap: 20px;
+    align-items: center;
+    background-image: linear-gradient(135deg, #b0b0b0, #7d7d7d);
+    flex-direction: row-reverse;
+    box-shadow: 10px 10px 20px black;
+    flex: 2;
+    overflow: hidden;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+.imgtaldeak {
+    /*taldean taulan dagoen ergazkiari estiloa emateko*/
+    width: 90px;
+    border: 2px solid white;
+    border-radius: 15px;
+    box-shadow: 10px 10px 20px black;
+
+}
+
+a {
+    /*Footerrean dauden argazkiak edukitzeko*/
+    text-decoration: none;
+    color: white;
+    margin: 15px;
+}
+
+.imgfooter:hover {
+    /*footerrean dauden argazkiak koloroz aldatzeko gainetik pasatzerakoan*/
+    background-color: whitesmoke;
+
+}
+
+.trio {
+    /*taldeen informazioa lerroan jartzeko*/
+    display: flex;
+    gap: 25px;
+
+}
+
+.Taldeak {
+    /*taldeak hirunaka jartzeko*/
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.club {
+    /*article bakoitzeko diseinua*/
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 20px;
+    background-image: linear-gradient(135deg, #b0b0b0, #7d7d7d);
+    justify-content: center;
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 10px 10px 20px black;
+    overflow: hidden;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+}
+
+.club audio {
+    /*taldeen audioen estiloa*/
+    align-items: flex-end;
+}
+
+.club p {
+    /*taldeen informazioaren estiloa*/
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.imgtaldea {
+    /*taldeen ezkutu-en diseinua*/
+    width: 90px;
+    align-items: flex-start;
+}
+
+h2 {
+    /*taldeen izena estiloa emateko*/
+    display: flex;
+    justify-content: center;
+    text-decoration: underline;
+}
+
+.Bideoak {
+    /*Bideoentzako laukiak*/
+    border: 5px solid rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 32%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 10px 10px 20px black;
+}
+
+h3 {
+    /*hirugarren mailako izenburuak*/
+    color: rgb(253, 251, 251);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: underline;
+}
+
+.Berria {
+    /*berrien laukiak*/
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 20px;
+    width: 20%;
+    background-image: linear-gradient(135deg, #b0b0b0, #7d7d7d);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.imgberria {
+    /*berrien argazkiak*/
+    width: 100%;
+    border: 2px solid white;
+    border-radius: 15px;
+    box-shadow: 10px 10px 20px black;
+}
+
+.tabla {
+    /*taularen estiloa*/
+    border-collapse: collapse;
+    width: 80%;
+    font-family: Arial, sans-serif;
+    margin-left: 500px;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+th,
+td {
+    /*taulako goiburuak eta gelaxkak*/
+    border: 1px solid #333;
+    padding-right: 25px;
+    text-align: center;
+}
+
+th {
+    /*taulako goiburuak*/
+    background-color: #004080;
+    color: white;
+}
+
+h2 {
+    /*bigarren mailako izenburuak*/
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.athletic {
+    /*athletic club-en bideoaren dimentsioak*/
+    width: 100%;
+}
+
+.betis {
+    /*betis-en bideoaren dimentsioak*/
+    width: 100%;
+    height: 100%;
+}
+
+.getafe {
+    /*getafe-en bideoaren dimentsioak*/
+    width: 100%;
+    height: 100%;
+
+}
+
+.barcelona {
+    /*barcelona-en bideoaren dimentsioak*/
+    width: 100%;
+    height: 100%;
+}
+
+.erreala {
+    /*erreala-en bideoaren dimentsioak*/
+    width: 100%;
+}
+
+.madrid {
+    /*madrid-en bideoaren dimentsioak*/
+    width: 100%;
+    height: 100%;
+}
+
+.imgGetafe {
+    /*getafe argazkiaren dimentsioak*/
+    width: 90px;
+    align-items: flex-start;
+}
+
+.klasifikazioa {
+    /*klasifikazio taula kokatzeko*/
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-right: 500px;
+}
+
+.texto {
+    /*testu orokorra*/
+    object-position: center;
+    margin-bottom: 50px;
+    color: white;
+    max-width: 700px;
+    border: 2px solid white;
+    border-radius: 15px;
+    padding: 20px;
+    gap: 20px;
+    align-items: center;
+    background-image: linear-gradient(135deg, #b0b0b0, #7d7d7d);
+    flex-direction: row-reverse;
+    box-shadow: 10px 10px 20px black;
+    flex: 1;
+    overflow: hidden;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+.Lehenak {
+    /*lehen postuentzako kolorea*/
+    background-color: rgb(142, 75, 142);
+    color: white;
+}
+
+.Bigarrenak {
+    /*bigarren postuentzako kolorea*/
+    background-color: rgb(230, 164, 43);
+    color: white;
+}
+
+.Hirugarrenak {
+    /*hirugarren postuentzako kolorea*/
+    background-color: rgb(63, 194, 63);
+    color: white;
+}
+
+.News {
+    /*berrien konfigurazioa*/
+    display: flex;
+    gap: 25px;
+    margin-left: 290px;
+
+}

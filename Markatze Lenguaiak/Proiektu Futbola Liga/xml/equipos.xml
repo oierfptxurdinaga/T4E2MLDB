@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="equipos.xsl"?>
+
+<equipos
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:noNamespaceSchemaLocation="equipos.xsd">
+
+  <equipo>
+    <id>1</id>
+    <nombre
+      foto="../irudiak/ariz.png"
+      pagina="../taldeak/ariz.html">
+      SD Ariz
+    </nombre>
+    <anioCreacion>1982</anioCreacion>
+    <zelaia>Campo de Ariz</zelaia>
+  </equipo>
+
+  <equipo>
+    <id>2</id>
+    <nombre
+      foto="../irudiak/basconia.png"
+      pagina="../taldeak/baskonia.html">
+      CD Baskonia
+    </nombre>
+    <anioCreacion>1975</anioCreacion>
+    <zelaia>Campo de Baskonia</zelaia>
+  </equipo>
+
+  <equipo>
+    <id>3</id>
+    <nombre
+      foto="../irudiak/santutxu.png"
+      pagina="../taldeak/santutxu.html">
+      Santutxu FC
+    </nombre>
+    <anioCreacion>1918</anioCreacion>
+    <zelaia>Maiona</zelaia>
+  </equipo>
+
+  <equipo>
+    <id>4</id>
+    <nombre
+      foto="../irudiak/merced.png"
+      pagina="../taldeak/merced.html">
+      La Merced
+    </nombre>
+    <anioCreacion>1946</anioCreacion>
+    <zelaia>La Merced</zelaia>
+  </equipo>
+
+  <equipo>
+    <id>5</id>
+    <nombre
+      foto="../irudiak/umore ona_resized.png"
+      pagina="../taldeak/umoreona.html">
+      Umore Ona
+    </nombre>
+    <anioCreacion>1962</anioCreacion>
+    <zelaia>Umore Ona Kirol Zelaia</zelaia>
+  </equipo>
+
+  <equipo>
+    <id>6</id>
+    <nombre
+      foto="../irudiak/moraza-removebg-preview.png"
+      pagina="../taldeak/moraza.html">
+      SD Moraza
+    </nombre>
+    <anioCreacion>1925</anioCreacion>
+    <zelaia>Artxanda</zelaia>
+  </equipo>
+
+</equipos>
