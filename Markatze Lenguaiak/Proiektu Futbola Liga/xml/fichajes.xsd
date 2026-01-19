@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <!-- Tipo entero positivo para el precio -->
+  <xs:simpleType name="enteroPositivo">
+    <xs:restriction base="xs:int">
+      <xs:minInclusive value="1"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="fichajes">
+    <xs:complexType>
+      <xs:sequence>
+
+        <xs:element name="fichaje" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+
+              <!-- id opcional -->
+              <xs:element name="id" type="xs:int" minOccurs="0"/>
+
+              <!-- jugador -->
+              <xs:element name="jugador" type="xs:string"/>
+
+              <!-- origen con atributo escudo -->
+              <xs:element name="origen">
+                <xs:complexType mixed="true">
+                  <xs:attribute name="escudo" type="xs:string" use="required"/>
+                </xs:complexType>
+              </xs:element>
+
+              <!-- destino con atributo escudo -->
+              <xs:element name="destino">
+                <xs:complexType mixed="true">
+                  <xs:attribute name="escudo" type="xs:string" use="required"/>
+                </xs:complexType>
+              </xs:element>
+
+              <!-- precio entero positivo -->
+              <xs:element name="precio" type="enteroPositivo"/>
+
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>
+
