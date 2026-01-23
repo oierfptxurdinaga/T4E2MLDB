@@ -6,8 +6,10 @@
 
 <xsl:template match="/">
 <html lang="es">
+  
 <head>
   <meta charset="UTF-8"/>
+  <link rel="icon" type="img/jpg" href="irudiak/balon.ico"></link>
   <title>Liga Fitxaketak</title>
 
   <style>
@@ -19,7 +21,7 @@
 
     /* ===== HEADER ===== */
         header {
-  background-color: #dbe4e7;
+  background-color: #d3dde0;
   padding: 20px 40px;
   display: grid;
   grid-template-columns: 1fr auto 1fr;
