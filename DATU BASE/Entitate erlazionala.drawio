@@ -1,0 +1,117 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36" version="29.2.7">
+  <diagram name="Página-1" id="rOw1_eelYH6ReQ0jvjsn">
+    <mxGraphModel dx="1025" dy="422" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CreEKpwLZmK51d-CpcBI-2" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;b style=&quot;font-weight:normal;&quot; id=&quot;docs-internal-guid-f4c0dcf0-7fff-c51f-53e2-625ad2a5282f&quot;&gt;&lt;p dir=&quot;ltr&quot; style=&quot;line-height:1.2;margin-top:0pt;margin-bottom:0pt;&quot;&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;Arbitroa &lt;/span&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;(&lt;/span&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;arbitroaId&lt;/span&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;, izenaA, passwordA, adina)&lt;/span&gt;&lt;/p&gt;&lt;/b&gt;&lt;br class=&quot;Apple-interchange-newline&quot;&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="120" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="CreEKpwLZmK51d-CpcBI-3" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;b style=&quot;font-weight:normal;&quot; id=&quot;docs-internal-guid-e6cb213e-7fff-1673-1656-6c2439acb6ba&quot;&gt;&lt;p dir=&quot;ltr&quot; style=&quot;line-height:1.2;margin-top:0pt;margin-bottom:0pt;&quot;&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;Denboraldia &lt;/span&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;( &lt;/span&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;denboraldiaID&lt;/span&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;, Izena)&lt;/span&gt;&lt;/p&gt;&lt;/b&gt;&lt;br class=&quot;Apple-interchange-newline&quot;&gt;" vertex="1">
+          <mxGeometry height="20" width="250" x="120" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="CreEKpwLZmK51d-CpcBI-4" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;b style=&quot;font-weight:normal;&quot; id=&quot;docs-internal-guid-3834126a-7fff-6f2c-74a8-f15fe75993b8&quot;&gt;&lt;p dir=&quot;ltr&quot; style=&quot;line-height:1.2;margin-top:0pt;margin-bottom:0pt;&quot;&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;Jardunaldia &lt;/span&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;( &lt;/span&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;jardunaldiaID&lt;/span&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;, dataJ,&amp;nbsp; zbkJ)&lt;/span&gt;&lt;/p&gt;&lt;br&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="280" x="120" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="CreEKpwLZmK51d-CpcBI-5" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;b style=&quot;font-weight:normal;&quot; id=&quot;docs-internal-guid-db430ef4-7fff-a4ad-2582-a44823dc9739&quot;&gt;&lt;p dir=&quot;ltr&quot; style=&quot;line-height:1.2;margin-top:0pt;margin-bottom:0pt;&quot;&gt;&lt;span style=&quot;font-size: 10pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent; font-weight: 700; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;&quot;&gt;Partidua &lt;/span&gt;&lt;span style=&quot;font-size: 10pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent; font-weight: 400; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;&quot;&gt;(&lt;/span&gt;&lt;span style=&quot;font-size: 10pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent; font-weight: 400; font-style: normal; font-variant: normal; text-decoration: underline; text-decoration-skip-ink: none; vertical-align: baseline; white-space: pre-wrap;&quot;&gt;partiduaId&lt;/span&gt;&lt;span style=&quot;font-size: 10pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent; font-weight: 400; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;&quot;&gt;, golLokal, golKanpoko, jardunaldiaID,&lt;/span&gt;&lt;span id=&quot;docs-internal-guid-db430ef4-7fff-a4ad-2582-a44823dc9739&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;span style=&quot;font-family: Arial, sans-serif; font-size: 13.3333px; white-space-collapse: preserve;&quot;&gt;denboraldiaID, &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-family: Arial, sans-serif; font-size: 10pt; white-space-collapse: preserve;&quot;&gt;taldeLokalID, taldeKanpokoID, arbitroaId)&lt;/span&gt;&lt;/p&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="690" x="120" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="CreEKpwLZmK51d-CpcBI-6" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;b style=&quot;font-weight:normal;&quot; id=&quot;docs-internal-guid-9aae36b2-7fff-eeee-68a8-92564771e933&quot;&gt;&lt;p dir=&quot;ltr&quot; style=&quot;line-height:1.2;margin-top:0pt;margin-bottom:0pt;&quot;&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;Taldea &lt;/span&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;(&lt;/span&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;taldeID&lt;/span&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;, izenaT, zelaiaT)&lt;/span&gt;&lt;/p&gt;&lt;/b&gt;&lt;br class=&quot;Apple-interchange-newline&quot;&gt;" vertex="1">
+          <mxGeometry height="18" width="260" x="120" y="352" as="geometry" />
+        </mxCell>
+        <mxCell id="CreEKpwLZmK51d-CpcBI-7" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;b style=&quot;font-weight:normal;&quot; id=&quot;docs-internal-guid-0ad5deca-7fff-2e55-ec86-6f5317e1b46b&quot;&gt;&lt;p dir=&quot;ltr&quot; style=&quot;line-height:1.2;margin-top:0pt;margin-bottom:0pt;&quot;&gt;&lt;span style=&quot;font-size: 10pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent; font-weight: 700; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;&quot;&gt;Gola &lt;/span&gt;&lt;span style=&quot;font-size: 10pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent; font-weight: 400; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;&quot;&gt;( &lt;/span&gt;&lt;span style=&quot;font-size: 10pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent; font-weight: 400; font-style: normal; font-variant: normal; text-decoration: underline; text-decoration-skip-ink: none; vertical-align: baseline; white-space: pre-wrap;&quot;&gt;golakID&lt;/span&gt;&lt;span style=&quot;font-size: 10pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent; font-weight: 400; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;&quot;&gt;, minutua, denboraldiaID, jardunaldiaID, &lt;/span&gt;&lt;span id=&quot;docs-internal-guid-0ad5deca-7fff-2e55-ec86-6f5317e1b46b&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;span style=&quot;font-family: Arial, sans-serif; font-size: 13.3333px; white-space-collapse: preserve;&quot;&gt;partiduaId&lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-family: Arial, sans-serif; font-size: 10pt; white-space-collapse: preserve;&quot;&gt;, jokalariId)&lt;/span&gt;&lt;/p&gt;&lt;br&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="18" width="480" x="120" y="297" as="geometry" />
+        </mxCell>
+        <mxCell id="CreEKpwLZmK51d-CpcBI-8" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;b style=&quot;font-weight:normal;&quot; id=&quot;docs-internal-guid-cc153774-7fff-77d2-76d2-c19f195a19da&quot;&gt;&lt;p dir=&quot;ltr&quot; style=&quot;line-height:1.2;margin-top:0pt;margin-bottom:0pt;&quot;&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;Jokalaria &lt;/span&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;( &lt;/span&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;jokalariId&lt;/span&gt;&lt;span style=&quot;font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot;&gt;, izenaJo, zbkJo, Adina, taldeID)&lt;/span&gt;&lt;/p&gt;&lt;br&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="350" x="120" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="CreEKpwLZmK51d-CpcBI-10" edge="1" parent="1" source="CreEKpwLZmK51d-CpcBI-5" style="endArrow=classic;html=1;rounded=0;exitX=0.942;exitY=0.667;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="CreEKpwLZmK51d-CpcBI-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="270" />
+              <mxPoint x="820" y="270" />
+              <mxPoint x="820" y="140" />
+              <mxPoint x="200" y="140" />
+            </Array>
+            <mxPoint x="390" y="290" as="sourcePoint" />
+            <mxPoint x="210" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CreEKpwLZmK51d-CpcBI-11" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.436;entryY=0.976;entryDx=0;entryDy=0;entryPerimeter=0;" target="CreEKpwLZmK51d-CpcBI-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="230" />
+              <mxPoint x="242" y="230" />
+            </Array>
+            <mxPoint x="420" y="244" as="sourcePoint" />
+            <mxPoint x="450" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CreEKpwLZmK51d-CpcBI-13" edge="1" parent="1" source="CreEKpwLZmK51d-CpcBI-5" style="endArrow=classic;html=1;rounded=0;exitX=0.545;exitY=0.125;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="CreEKpwLZmK51d-CpcBI-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="495" y="180" />
+              <mxPoint x="245" y="180" />
+            </Array>
+            <mxPoint x="450" y="310" as="sourcePoint" />
+            <mxPoint x="245" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CreEKpwLZmK51d-CpcBI-16" edge="1" parent="1" source="CreEKpwLZmK51d-CpcBI-8" style="endArrow=classic;html=1;rounded=0;exitX=0.837;exitY=-0.004;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="CreEKpwLZmK51d-CpcBI-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="413" y="390" />
+              <mxPoint x="185" y="390" />
+            </Array>
+            <mxPoint x="450" y="310" as="sourcePoint" />
+            <mxPoint x="180" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CreEKpwLZmK51d-CpcBI-18" edge="1" parent="1" source="CreEKpwLZmK51d-CpcBI-8" style="endArrow=classic;html=1;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="208" y="440" />
+              <mxPoint x="540" y="440" />
+            </Array>
+            <mxPoint x="450" y="310" as="sourcePoint" />
+            <mxPoint x="540" y="318" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CreEKpwLZmK51d-CpcBI-19" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.393;entryY=1.12;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="288" />
+              <mxPoint x="70" y="288" />
+              <mxPoint x="70" y="228" />
+              <mxPoint x="230" y="228" />
+            </Array>
+            <mxPoint x="390" y="308" as="sourcePoint" />
+            <mxPoint x="230.03999999999996" y="210.39999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CreEKpwLZmK51d-CpcBI-20" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.13;entryY=0.667;entryDx=0;entryDy=0;entryPerimeter=0;" target="CreEKpwLZmK51d-CpcBI-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="270" />
+              <mxPoint x="210" y="270" />
+            </Array>
+            <mxPoint x="480" y="306" as="sourcePoint" />
+            <mxPoint x="500" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CreEKpwLZmK51d-CpcBI-22" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;exitX=0.417;exitY=0.167;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.428;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="CreEKpwLZmK51d-CpcBI-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="319" y="295" />
+              <mxPoint x="39" y="295" />
+              <mxPoint x="39" y="185" />
+              <mxPoint x="227" y="185" />
+            </Array>
+            <mxPoint x="319.1600000000001" y="305.0060000000001" as="sourcePoint" />
+            <mxPoint x="227" y="165" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

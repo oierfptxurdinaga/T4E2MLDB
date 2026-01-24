@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <!-- Tipo restringido para equipo (1 a 6) -->
+  <xs:simpleType name="equipoValido">
+    <xs:restriction base="xs:int">
+      <xs:minInclusive value="1"/>
+      <xs:maxInclusive value="6"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Tipo restringido para posicion -->
+  <xs:simpleType name="posicionValida">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Portero"/>
+      <xs:enumeration value="Defensa"/>
+      <xs:enumeration value="Centrocampista"/>
+      <xs:enumeration value="Delantero"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Elementos -->
+  <xs:element name="jugadores">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="jugadorLista" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="jugador" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:attribute name="nombre" type="xs:string" use="required"/>
+                  <xs:attribute name="posicion" type="posicionValida" use="required"/>
+                  <xs:attribute name="equipo" type="equipoValido" use="required"/>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

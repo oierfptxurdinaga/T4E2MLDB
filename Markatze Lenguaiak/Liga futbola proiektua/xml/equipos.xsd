@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <!-- Tipo entero positivo -->
+  <xs:simpleType name="enteroPositivo">
+    <xs:restriction base="xs:int">
+      <xs:minInclusive value="1"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Tipo para el año de creación -->
+  <xs:simpleType name="anioCreacion">
+    <xs:restriction base="xs:int">
+      <xs:minInclusive value="1800"/>
+      <xs:maxInclusive value="2100"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="equipos">
+    <xs:complexType>
+      <xs:sequence>
+
+        <xs:element name="equipo" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+
+              <xs:element name="id" type="enteroPositivo"/>
+
+              <!-- nombre con foto y web -->
+              <xs:element name="nombre">
+                <xs:complexType mixed="true">
+                  <xs:attribute name="foto" type="xs:string" use="required"/>
+                  <xs:attribute name="pagina" type="xs:string" use="required"/>
+                </xs:complexType>
+              </xs:element>
+
+              <!-- año de creación -->
+              <xs:element name="anioCreacion" type="anioCreacion"/>
+
+              <!-- zelaia -->
+              <xs:element name="zelaia" type="xs:string"/>
+
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>
